@@ -6,7 +6,9 @@
 * [Getting Started](https://facebook.github.io/react-native/docs/getting-started.html)
 # Twitter
 * [API reference index](https://developer.twitter.com/en/docs/api-reference-index)
-  * [GET statuses/home_timeline](https://developer.twitter.com/en/docs/tweets/timelines/api-reference/get-statuses-home_timeline)
+  * [Get Tweet Timelines](https://developer.twitter.com/en/docs/tweets/timelines/overview)
+    * [Working with timelines](https://developer.twitter.com/en/docs/tweets/timelines/guides/working-with-timelines)
+    * [GET statuses/home_timeline](https://developer.twitter.com/en/docs/tweets/timelines/api-reference/get-statuses-home_timeline)
 * [Docs](https://developer.twitter.com/en/docs)
   * [Rate Limits](https://developer.twitter.com/en/docs/basics/rate-limits)
   * [Rate Limiting](https://developer.twitter.com/en/docs/basics/rate-limiting)
