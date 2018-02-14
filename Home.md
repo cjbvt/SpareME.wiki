@@ -9,7 +9,8 @@
 * [Anaconda](https://www.anaconda.com/download/)
 ## Documentation and Tutorials
 ### Scikit-learn
-* [Supervised Learning](http://scikit-learn.org/stable/tutorial/statistical_inference/supervised_learning.html)
+* [A tutorial on statistical-learning for scientific data processing](http://scikit-learn.org/stable/tutorial/statistical_inference/index.html)
+  * [Supervised Learning](http://scikit-learn.org/stable/tutorial/statistical_inference/supervised_learning.html)
 * [Choosing the right estimator (flow chart)](http://scikit-learn.org/stable/tutorial/machine_learning_map/index.html)
 * [Working With Text Data](http://scikit-learn.org/stable/tutorial/text_analytics/working_with_text_data.html)
   * [Training a classifier](http://scikit-learn.org/stable/tutorial/text_analytics/working_with_text_data.html#training-a-classifier)
