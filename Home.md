@@ -11,6 +11,7 @@
 * [Supervised Learning](https://en.wikipedia.org/wiki/Supervised_learning)
 * [Statistical Classification](https://en.wikipedia.org/wiki/Statistical_classification)
 * [Probabilistic Classification](https://en.wikipedia.org/wiki/Probabilistic_classification)
+* [Binary Classification](https://en.wikipedia.org/wiki/Binary_classification)
 ### Scikit-learn
 * [User Guide](http://scikit-learn.org/stable/user_guide.html)
   * [1. Supervised Learning](http://scikit-learn.org/stable/supervised_learning.html)
