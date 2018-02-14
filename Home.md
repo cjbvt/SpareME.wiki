@@ -4,6 +4,12 @@
 * [UI styling sandbox](https://snack.expo.io/)
 ## Documentation and Tutorials
 * [Getting Started](https://facebook.github.io/react-native/docs/getting-started.html)
+# Twitter
+* [API reference index](https://developer.twitter.com/en/docs/api-reference-index)
+  * [GET statuses/home_timeline](https://developer.twitter.com/en/docs/tweets/timelines/api-reference/get-statuses-home_timeline)
+* [Docs](https://developer.twitter.com/en/docs)
+  * [Rate Limits](https://developer.twitter.com/en/docs/basics/rate-limits)
+  * [Rate Limiting](https://developer.twitter.com/en/docs/basics/rate-limiting)
 # NLP and Machine Learning
 ## Tools
 * [Anaconda](https://www.anaconda.com/download/)
