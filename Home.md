@@ -2,6 +2,8 @@
 * [Getting Started](https://facebook.github.io/react-native/docs/getting-started.html)
 * [create-react-native-app](https://github.com/react-community/create-react-native-app)
 * [UI styling sandbox](https://snack.expo.io/)
+* [NPM twitter package](https://www.npmjs.com/package/react-native-simple-twitter)
+* [twitter clone tutorial](https://hackernoon.com/how-to-make-a-simple-twitter-clone-with-react-native-4b6c45940583)
 
 # Twitter
 * [API reference index](https://developer.twitter.com/en/docs/api-reference-index)
