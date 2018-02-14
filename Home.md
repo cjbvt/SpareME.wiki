@@ -13,10 +13,15 @@
   * [Rate Limits](https://developer.twitter.com/en/docs/basics/rate-limits)
   * [Rate Limiting](https://developer.twitter.com/en/docs/basics/rate-limiting)
 # NLP and Machine Learning
-## Tools
-* [Anaconda](https://www.anaconda.com/download/)
-## Documentation and Tutorials
-### scikit-learn
+## Articles and Wikipedia Links
+* [Machine Learning is Fun! The world’s easiest introduction to Machine Learning](https://medium.com/@ageitgey/machine-learning-is-fun-80ea3ec3c471)
+* [How I Shipped a Neural Network on iOS with CoreML, PyTorch, and React Native](https://attardi.org/pytorch-and-coreml)
+* [Supervised Learning](https://en.wikipedia.org/wiki/Supervised_learning)
+* [Statistical Classification](https://en.wikipedia.org/wiki/Statistical_classification)
+* [Probabilistic Classification](https://en.wikipedia.org/wiki/Probabilistic_classification)
+* [Binary Classification](https://en.wikipedia.org/wiki/Binary_classification)
+* [Naive Bayes Classifier](https://en.wikipedia.org/wiki/Naive_Bayes_classifier)
+## scikit-learn
 * [scikit-learn Tutorials](http://scikit-learn.org/stable/tutorial/index.html)
   * [An introduction to machine learning with scikit-learn](http://scikit-learn.org/stable/tutorial/basic/tutorial.html)
   * [A tutorial on statistical-learning for scientific data processing](http://scikit-learn.org/stable/tutorial/statistical_inference/index.html)
@@ -29,19 +34,12 @@
     * [1.9. Naive Bayes](http://scikit-learn.org/stable/modules/naive_bayes.html)
   * [3. Model Selection](http://scikit-learn.org/stable/model_selection.html)
     * [3.3. Model evaluation: quantifying the quality of predictions](http://scikit-learn.org/stable/modules/model_evaluation.html)
-### NLTK
+## NLTK
 * [Classifiers](http://www.nltk.org/howto/classify.html)
 * [Natural Language Processing with Python – Analyzing Text with the Natural Language Toolkit](http://www.nltk.org/book/)
   * [Chapter 6: Learning to Classify Text](http://www.nltk.org/book/ch06.html)
-### General Machine Learning
-* [Machine Learning is Fun! The world’s easiest introduction to Machine Learning](https://medium.com/@ageitgey/machine-learning-is-fun-80ea3ec3c471)
-* [Supervised Learning](https://en.wikipedia.org/wiki/Supervised_learning)
-* [Statistical Classification](https://en.wikipedia.org/wiki/Statistical_classification)
-* [Probabilistic Classification](https://en.wikipedia.org/wiki/Probabilistic_classification)
-* [Binary Classification](https://en.wikipedia.org/wiki/Binary_classification)
-* [Naive Bayes Classifier](https://en.wikipedia.org/wiki/Naive_Bayes_classifier)
-## Articles
-* [How I Shipped a Neural Network on iOS with CoreML, PyTorch, and React Native](https://attardi.org/pytorch-and-coreml)
+## Tools
+* [Anaconda](https://www.anaconda.com/download/)
 # Hate Speech, Cyberbullying, and Abuse
 ## Articles
 * [Cyberbullying Detection with Weakly Supervised Machine Learning](http://people.cs.vt.edu/~bhuang/papers/raisi-asonam17.pdf) <- coincidentally, Virginia Tech authors
