@@ -21,6 +21,8 @@
 * [Probabilistic Classification](https://en.wikipedia.org/wiki/Probabilistic_classification)
 * [Binary Classification](https://en.wikipedia.org/wiki/Binary_classification)
 * [Naive Bayes Classifier](https://en.wikipedia.org/wiki/Naive_Bayes_classifier)
+* [UC Berkeley CS188 Intro to AI -- Course Materials](http://ai.berkeley.edu/lecture_videos.html)
+* [Artificial Intelligence Lecture Videos](http://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-034-artificial-intelligence-fall-2010/lecture-videos/)
 ## scikit-learn
 * [scikit-learn Tutorials](http://scikit-learn.org/stable/tutorial/index.html)
   * [An introduction to machine learning with scikit-learn](http://scikit-learn.org/stable/tutorial/basic/tutorial.html)
