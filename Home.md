@@ -15,7 +15,7 @@
     * [Supervised Learning](http://scikit-learn.org/stable/tutorial/statistical_inference/supervised_learning.html)
   * [Working With Text Data](http://scikit-learn.org/stable/tutorial/text_analytics/working_with_text_data.html)
     * [Training a classifier](http://scikit-learn.org/stable/tutorial/text_analytics/working_with_text_data.html#training-a-classifier)
-* [Choosing the right estimator (flow chart)](http://scikit-learn.org/stable/tutorial/machine_learning_map/index.html)
+  * [Choosing the right estimator (flow chart)](http://scikit-learn.org/stable/tutorial/machine_learning_map/index.html)
 * [User Guide](http://scikit-learn.org/stable/user_guide.html)
   * [1. Supervised Learning](http://scikit-learn.org/stable/supervised_learning.html)
     * [1.9. Naive Bayes](http://scikit-learn.org/stable/modules/naive_bayes.html)
