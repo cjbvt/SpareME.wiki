@@ -1,3 +1,9 @@
+# React Native
+## Tools
+* [create-react-native-app](https://github.com/react-community/create-react-native-app)
+* [UI styling sandbox](https://snack.expo.io/)
+## Documentation and Tutorials
+* [Getting Started](https://facebook.github.io/react-native/docs/getting-started.html)
 # NLP and Machine Learning
 ## Tools
 * [Anaconda](https://www.anaconda.com/download/)
