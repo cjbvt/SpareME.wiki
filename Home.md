@@ -20,6 +20,7 @@
 * [Choosing the right estimator (flow chart)](http://scikit-learn.org/stable/tutorial/machine_learning_map/index.html)
 * [Working With Text Data](http://scikit-learn.org/stable/tutorial/text_analytics/working_with_text_data.html)
   * [Training a classifier](http://scikit-learn.org/stable/tutorial/text_analytics/working_with_text_data.html#training-a-classifier)
+* [Supervised Learning](http://scikit-learn.org/stable/tutorial/statistical_inference/supervised_learning.html)
 ### NLTK
 * [Book](http://www.nltk.org/book/)
   * [Chapter 6: Learning to Classify Text](http://www.nltk.org/book/ch06.html)
