@@ -5,7 +5,8 @@
 * [Supervised Learning](https://en.wikipedia.org/wiki/Supervised_learning)
 ### Scikit-learn
 * [User Guide](http://scikit-learn.org/stable/user_guide.html)
-  * [Chapter 1: Supervised Learning](http://scikit-learn.org/stable/supervised_learning.html)
+  * [1. Supervised Learning](http://scikit-learn.org/stable/supervised_learning.html)
+    * [1.9. Naive Bayes](http://scikit-learn.org/stable/modules/naive_bayes.html)
 * [Choosing the right estimator (flow chart)](http://scikit-learn.org/stable/tutorial/machine_learning_map/index.html)
 ### NLTK
 * [Book](http://www.nltk.org/book/)
