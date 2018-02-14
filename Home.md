@@ -16,7 +16,6 @@
 ## Articles and Wikipedia Links
 * [Machine Learning is Fun! The world’s easiest introduction to Machine Learning](https://medium.com/@ageitgey/machine-learning-is-fun-80ea3ec3c471)
 * [A visual introduction to machine learning](http://www.r2d3.us/visual-intro-to-machine-learning-part-1/)
-* [How I Shipped a Neural Network on iOS with CoreML, PyTorch, and React Native](https://attardi.org/pytorch-and-coreml)
 * [Supervised Learning](https://en.wikipedia.org/wiki/Supervised_learning)
 * [Statistical Classification](https://en.wikipedia.org/wiki/Statistical_classification)
 * [Probabilistic Classification](https://en.wikipedia.org/wiki/Probabilistic_classification)
@@ -24,6 +23,7 @@
 * [Naive Bayes Classifier](https://en.wikipedia.org/wiki/Naive_Bayes_classifier)
 * [UC Berkeley CS188 Intro to AI -- Course Materials](http://ai.berkeley.edu/lecture_videos.html)
 * [Artificial Intelligence Lecture Videos](http://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-034-artificial-intelligence-fall-2010/lecture-videos/)
+* [How I Shipped a Neural Network on iOS with CoreML, PyTorch, and React Native](https://attardi.org/pytorch-and-coreml)
 ## scikit-learn
 * [scikit-learn Tutorials](http://scikit-learn.org/stable/tutorial/index.html)
   * [An introduction to machine learning with scikit-learn](http://scikit-learn.org/stable/tutorial/basic/tutorial.html)
