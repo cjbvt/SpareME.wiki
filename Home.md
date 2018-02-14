@@ -17,6 +17,7 @@
 * [Machine Learning is Fun! The world’s easiest introduction to Machine Learning](https://medium.com/@ageitgey/machine-learning-is-fun-80ea3ec3c471)
 * [Dive into Machine Learning with Python Jupyter notebook and scikit-learn!](https://hangtwenty.github.io/dive-into-machine-learning/)
   * [A visual introduction to machine learning](http://www.r2d3.us/visual-intro-to-machine-learning-part-1/)
+* [Machine Learning in a Week](https://medium.com/learning-new-stuff/machine-learning-in-a-week-a0da25d59850)
 * [Supervised Learning](https://en.wikipedia.org/wiki/Supervised_learning)
 * [Statistical Classification](https://en.wikipedia.org/wiki/Statistical_classification)
 * [Probabilistic Classification](https://en.wikipedia.org/wiki/Probabilistic_classification)
