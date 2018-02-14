@@ -19,6 +19,8 @@
 * [User Guide](http://scikit-learn.org/stable/user_guide.html)
   * [1. Supervised Learning](http://scikit-learn.org/stable/supervised_learning.html)
     * [1.9. Naive Bayes](http://scikit-learn.org/stable/modules/naive_bayes.html)
+  * [3. Model Selection](http://scikit-learn.org/stable/model_selection.html)
+    * [3.3. Model evaluation: quantifying the quality of predictions](http://scikit-learn.org/stable/modules/model_evaluation.html)
 ### NLTK
 * [Classifiers](http://www.nltk.org/howto/classify.html)
 * [Book](http://www.nltk.org/book/)
