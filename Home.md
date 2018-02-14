@@ -2,6 +2,9 @@
 ## Tools
 * [Anaconda](https://www.anaconda.com/download/)
 ## Documentation and Tutorials
+* [Supervised Learning](https://en.wikipedia.org/wiki/Supervised_learning)
+* [Scikit-learn User Guide](http://scikit-learn.org/stable/user_guide.html)
+  * [Chapter 1: Supervised Learning](http://scikit-learn.org/stable/supervised_learning.html)
 * [NLTK Book](http://www.nltk.org/book/)
   * [Chapter 6: Learning to Classify Text](http://www.nltk.org/book/ch06.html)
 * [NLTK Classifiers](http://www.nltk.org/howto/classify.html)
