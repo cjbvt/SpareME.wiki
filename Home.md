@@ -7,3 +7,9 @@
 * [NLTK Classifiers](http://www.nltk.org/howto/classify.html)
 ## Articles
 * [How I Shipped a Neural Network on iOS with CoreML, PyTorch, and React Native](https://attardi.org/pytorch-and-coreml)
+# Hate Speech, Cyberbullying, and Abuse
+## Articles
+* [Cyberbullying Detection with Weakly Supervised Machine Learning](http://people.cs.vt.edu/~bhuang/papers/raisi-asonam17.pdf) <- coincidentally, Virginia Tech authors
+* [How Machine Learning Can Help Us Combat Online Abuse: A Primer](https://cyberbullying.org/machine-learning-can-help-us-combat-online-abuse-primer)
+* [Harmful Speech Online: At the Intersection of Algorithms and Human Behavior](https://cyberbullying.org/harmful-speech-online-intersection-algorithms-human-behavior)
+* [Parental Monitoring Apps and Cyberbullying – Our Review and Recommendations](https://cyberbullying.org/parental-monitoring-apps-cyberbullying-review-recommendations)
