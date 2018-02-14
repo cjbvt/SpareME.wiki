@@ -1,9 +1,8 @@
 # React Native
-## Tools
+* [Getting Started](https://facebook.github.io/react-native/docs/getting-started.html)
 * [create-react-native-app](https://github.com/react-community/create-react-native-app)
 * [UI styling sandbox](https://snack.expo.io/)
-## Documentation and Tutorials
-* [Getting Started](https://facebook.github.io/react-native/docs/getting-started.html)
+
 # Twitter
 * [API reference index](https://developer.twitter.com/en/docs/api-reference-index)
   * [Get Tweet Timelines](https://developer.twitter.com/en/docs/tweets/timelines/overview)
@@ -12,21 +11,27 @@
 * [Docs](https://developer.twitter.com/en/docs)
   * [Rate Limits](https://developer.twitter.com/en/docs/basics/rate-limits)
   * [Rate Limiting](https://developer.twitter.com/en/docs/basics/rate-limiting)
+
 # NLP and Machine Learning
-## Articles and Wikipedia Links
+## Documentation and Tutorials
+### Introduction
 * [Machine Learning is Fun! The world’s easiest introduction to Machine Learning](https://medium.com/@ageitgey/machine-learning-is-fun-80ea3ec3c471)
 * [Dive into Machine Learning with Python Jupyter notebook and scikit-learn!](https://hangtwenty.github.io/dive-into-machine-learning/)
   * [A visual introduction to machine learning](http://www.r2d3.us/visual-intro-to-machine-learning-part-1/)
 * [Machine Learning in a Week](https://medium.com/learning-new-stuff/machine-learning-in-a-week-a0da25d59850)
+### Relevant Sub-Topics
 * [Supervised Learning](https://en.wikipedia.org/wiki/Supervised_learning)
 * [Statistical Classification](https://en.wikipedia.org/wiki/Statistical_classification)
 * [Probabilistic Classification](https://en.wikipedia.org/wiki/Probabilistic_classification)
 * [Binary Classification](https://en.wikipedia.org/wiki/Binary_classification)
 * [Naive Bayes Classifier](https://en.wikipedia.org/wiki/Naive_Bayes_classifier)
+### Other Resources
 * [UC Berkeley CS188 Intro to AI -- Course Materials](http://ai.berkeley.edu/lecture_videos.html)
 * [Artificial Intelligence Lecture Videos](http://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-034-artificial-intelligence-fall-2010/lecture-videos/)
 * [How I Shipped a Neural Network on iOS with CoreML, PyTorch, and React Native](https://attardi.org/pytorch-and-coreml)
-## scikit-learn
+## Tools
+* [Anaconda](https://www.anaconda.com/download/)
+### scikit-learn
 * [scikit-learn Tutorials](http://scikit-learn.org/stable/tutorial/index.html)
   * [An introduction to machine learning with scikit-learn](http://scikit-learn.org/stable/tutorial/basic/tutorial.html)
   * [A tutorial on statistical-learning for scientific data processing](http://scikit-learn.org/stable/tutorial/statistical_inference/index.html)
@@ -39,12 +44,11 @@
     * [1.9. Naive Bayes](http://scikit-learn.org/stable/modules/naive_bayes.html)
   * [3. Model Selection](http://scikit-learn.org/stable/model_selection.html)
     * [3.3. Model evaluation: quantifying the quality of predictions](http://scikit-learn.org/stable/modules/model_evaluation.html)
-## NLTK
+### NLTK
 * [Classifiers](http://www.nltk.org/howto/classify.html)
 * [Natural Language Processing with Python – Analyzing Text with the Natural Language Toolkit](http://www.nltk.org/book/)
   * [Chapter 6: Learning to Classify Text](http://www.nltk.org/book/ch06.html)
-## Tools
-* [Anaconda](https://www.anaconda.com/download/)
+
 # Hate Speech, Cyberbullying, and Abuse
 ## Articles
 * [How AI became Instagram's weapon of choice in the war on cyberbullying](https://www.techrepublic.com/article/how-ai-became-instagrams-weapon-of-choice-in-the-war-on-cyberbullying/)
@@ -53,5 +57,6 @@
 * [How Machine Learning Can Help Us Combat Online Abuse: A Primer](https://cyberbullying.org/machine-learning-can-help-us-combat-online-abuse-primer)
 * [Harmful Speech Online: At the Intersection of Algorithms and Human Behavior](https://cyberbullying.org/harmful-speech-online-intersection-algorithms-human-behavior)
 * [Parental Monitoring Apps and Cyberbullying – Our Review and Recommendations](https://cyberbullying.org/parental-monitoring-apps-cyberbullying-review-recommendations)
+
 # Miscellaneous
 * [GitHub Markdown Table of Contents Generator](https://github.com/arthurhammer/github-toc)
