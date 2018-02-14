@@ -18,6 +18,7 @@
   * [1. Supervised Learning](http://scikit-learn.org/stable/supervised_learning.html)
     * [1.9. Naive Bayes](http://scikit-learn.org/stable/modules/naive_bayes.html)
 * [Choosing the right estimator (flow chart)](http://scikit-learn.org/stable/tutorial/machine_learning_map/index.html)
+* [Working With Text Data](http://scikit-learn.org/stable/tutorial/text_analytics/working_with_text_data.html)
 ### NLTK
 * [Book](http://www.nltk.org/book/)
   * [Chapter 6: Learning to Classify Text](http://www.nltk.org/book/ch06.html)
