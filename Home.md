@@ -8,23 +8,24 @@
 ## Tools
 * [Anaconda](https://www.anaconda.com/download/)
 ## Documentation and Tutorials
+### Scikit-learn
+* [Supervised Learning](http://scikit-learn.org/stable/tutorial/statistical_inference/supervised_learning.html)
+* [Choosing the right estimator (flow chart)](http://scikit-learn.org/stable/tutorial/machine_learning_map/index.html)
+* [Working With Text Data](http://scikit-learn.org/stable/tutorial/text_analytics/working_with_text_data.html)
+  * [Training a classifier](http://scikit-learn.org/stable/tutorial/text_analytics/working_with_text_data.html#training-a-* [User Guide](http://scikit-learn.org/stable/user_guide.html)
+  * [1. Supervised Learning](http://scikit-learn.org/stable/supervised_learning.html)
+    * [1.9. Naive Bayes](http://scikit-learn.org/stable/modules/naive_bayes.html)
+classifier)
+### NLTK
+* [Classifiers](http://www.nltk.org/howto/classify.html)
+* [Book](http://www.nltk.org/book/)
+  * [Chapter 6: Learning to Classify Text](http://www.nltk.org/book/ch06.html)
+### Wikipedia
 * [Supervised Learning](https://en.wikipedia.org/wiki/Supervised_learning)
 * [Statistical Classification](https://en.wikipedia.org/wiki/Statistical_classification)
 * [Probabilistic Classification](https://en.wikipedia.org/wiki/Probabilistic_classification)
 * [Binary Classification](https://en.wikipedia.org/wiki/Binary_classification)
 * [Naive Bayes Classifier](https://en.wikipedia.org/wiki/Naive_Bayes_classifier)
-### Scikit-learn
-* [User Guide](http://scikit-learn.org/stable/user_guide.html)
-  * [1. Supervised Learning](http://scikit-learn.org/stable/supervised_learning.html)
-    * [1.9. Naive Bayes](http://scikit-learn.org/stable/modules/naive_bayes.html)
-* [Choosing the right estimator (flow chart)](http://scikit-learn.org/stable/tutorial/machine_learning_map/index.html)
-* [Working With Text Data](http://scikit-learn.org/stable/tutorial/text_analytics/working_with_text_data.html)
-  * [Training a classifier](http://scikit-learn.org/stable/tutorial/text_analytics/working_with_text_data.html#training-a-classifier)
-* [Supervised Learning](http://scikit-learn.org/stable/tutorial/statistical_inference/supervised_learning.html)
-### NLTK
-* [Book](http://www.nltk.org/book/)
-  * [Chapter 6: Learning to Classify Text](http://www.nltk.org/book/ch06.html)
-* [Classifiers](http://www.nltk.org/howto/classify.html)
 ## Articles
 * [How I Shipped a Neural Network on iOS with CoreML, PyTorch, and React Native](https://attardi.org/pytorch-and-coreml)
 # Hate Speech, Cyberbullying, and Abuse
