@@ -50,7 +50,6 @@
   * [Chapter 6: Learning to Classify Text](http://www.nltk.org/book/ch06.html)
 
 # Hate Speech, Cyberbullying, and Abuse
-## Articles
 * [How AI became Instagram's weapon of choice in the war on cyberbullying](https://www.techrepublic.com/article/how-ai-became-instagrams-weapon-of-choice-in-the-war-on-cyberbullying/)
   > "Machine learning algorithms have proven to be effective ways to detect hate speech and cyberbullying," said Tom Davidson, graduate student at Cornell University and coauthor of reports on hate speech and cyberbullying on social media, focusing on Twitter. A variety of different algorithms are verified as being effective, Davidson told TechRepublic, such as "logistic regression, Naive Bayes, random forests, support vector machines." But the key to all of these methods is a reliance on supervised learning, he said, which is a machine learning strategy of using labeled training data to make inferences. Davidson's research involved collecting millions of tweets that had potential cyberbullying undertones (racial slurs, expletives, etc.), labeling them, and feeding the data into an algorithm, Davidson said. The examples are used to train the algorithm, Davidson added, after which it should be able to classify hate speech on its own.
 * [Cyberbullying Detection with Weakly Supervised Machine Learning](http://people.cs.vt.edu/~bhuang/papers/raisi-asonam17.pdf) <- coincidentally, Virginia Tech authors
