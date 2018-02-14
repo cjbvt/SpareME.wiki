@@ -12,10 +12,10 @@
 * [Supervised Learning](http://scikit-learn.org/stable/tutorial/statistical_inference/supervised_learning.html)
 * [Choosing the right estimator (flow chart)](http://scikit-learn.org/stable/tutorial/machine_learning_map/index.html)
 * [Working With Text Data](http://scikit-learn.org/stable/tutorial/text_analytics/working_with_text_data.html)
-  * [Training a classifier](http://scikit-learn.org/stable/tutorial/text_analytics/working_with_text_data.html#training-a-* [User Guide](http://scikit-learn.org/stable/user_guide.html)
+  * [Training a classifier](http://scikit-learn.org/stable/tutorial/text_analytics/working_with_text_data.html#training-a-classifier)
+* [User Guide](http://scikit-learn.org/stable/user_guide.html)
   * [1. Supervised Learning](http://scikit-learn.org/stable/supervised_learning.html)
     * [1.9. Naive Bayes](http://scikit-learn.org/stable/modules/naive_bayes.html)
-classifier)
 ### NLTK
 * [Classifiers](http://www.nltk.org/howto/classify.html)
 * [Book](http://www.nltk.org/book/)
