@@ -1,7 +1,3 @@
-# Miscellaneous Tools
-* [GitHub Markdown Table of Contents Generator](https://github.com/arthurhammer/github-toc)
-* [UXPin UX Design Platform](https://www.uxpin.com/)
-
 # React Native
 * [Getting Started](https://facebook.github.io/react-native/docs/getting-started.html)
 * [create-react-native-app](https://github.com/react-community/create-react-native-app)
@@ -62,3 +58,7 @@
 * [How Machine Learning Can Help Us Combat Online Abuse: A Primer](https://cyberbullying.org/machine-learning-can-help-us-combat-online-abuse-primer)
 * [Harmful Speech Online: At the Intersection of Algorithms and Human Behavior](https://cyberbullying.org/harmful-speech-online-intersection-algorithms-human-behavior)
 * [Parental Monitoring Apps and Cyberbullying – Our Review and Recommendations](https://cyberbullying.org/parental-monitoring-apps-cyberbullying-review-recommendations)
+
+# Miscellaneous Tools
+* [GitHub Markdown Table of Contents Generator](https://github.com/arthurhammer/github-toc)
+* [UXPin UX Design Platform](https://www.uxpin.com/)
