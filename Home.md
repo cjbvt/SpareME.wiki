@@ -68,3 +68,4 @@
 # Miscellaneous Tools
 * [GitHub Markdown Table of Contents Generator](https://github.com/arthurhammer/github-toc)
 * [UXPin UX Design Platform](https://www.uxpin.com/)
+* [Git Tools - Signing Your Work](https://git-scm.com/book/en/v2/Git-Tools-Signing-Your-Work)
