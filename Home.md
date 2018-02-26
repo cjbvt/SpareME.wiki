@@ -74,6 +74,7 @@
 * [Hate Speech Detector Project](https://github.com/Data4Democracy/hate_speech_detector)
 * [Identifying Hate Speech](https://opendatascience.com/blog/identifying-hate-speech/)
 * [Cyberbullying and Hate Speech](https://www.ditchthelabel.org/wp-content/uploads/2016/11/Cyberbullying-and-hate-speech.pdf)
+* [Hate Speech Detection](https://futurice.com/blog/hate-speech-detection)
 
 # Miscellaneous Tools
 * [GitHub Markdown Table of Contents Generator](https://github.com/arthurhammer/github-toc)
