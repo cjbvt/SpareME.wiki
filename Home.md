@@ -59,6 +59,7 @@
 * [CrowdFlower Data For Everyone Full Library](https://www.crowdflower.com/data-for-everyone-full-library/)
 * [UCI Machine Learning Repository](https://archive.ics.uci.edu/ml/index.php)
 * [Bullying Traces Data Set](http://research.cs.wisc.edu/bullying/data.html)
+* [Automated Hate Speech Detection and the Problem of Offensive Language](https://github.com/t-davidson/hate-speech-and-offensive-language)
 
 # Hate Speech, Cyberbullying, and Abuse
 * [How AI became Instagram's weapon of choice in the war on cyberbullying](https://www.techrepublic.com/article/how-ai-became-instagrams-weapon-of-choice-in-the-war-on-cyberbullying/)
@@ -69,6 +70,8 @@
 * [Parental Monitoring Apps and Cyberbullying – Our Review and Recommendations](https://cyberbullying.org/parental-monitoring-apps-cyberbullying-review-recommendations)
 * [Anti-Bully Twitter Bot Project](https://github.com/bananabot1024/Anti-Bully)
 * [Cyberbullying Detection System Project](https://github.com/aneesha/cbd)
+* [Hate Speech Detector Project](https://github.com/Data4Democracy/hate_speech_detector)
+* [Identifying Hate Speech](https://opendatascience.com/blog/identifying-hate-speech/)
 
 # Miscellaneous Tools
 * [GitHub Markdown Table of Contents Generator](https://github.com/arthurhammer/github-toc)
