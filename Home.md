@@ -68,6 +68,7 @@
 * [How Machine Learning Can Help Us Combat Online Abuse: A Primer](https://cyberbullying.org/machine-learning-can-help-us-combat-online-abuse-primer)
 * [Harmful Speech Online: At the Intersection of Algorithms and Human Behavior](https://cyberbullying.org/harmful-speech-online-intersection-algorithms-human-behavior)
 * [Parental Monitoring Apps and Cyberbullying – Our Review and Recommendations](https://cyberbullying.org/parental-monitoring-apps-cyberbullying-review-recommendations)
+* [What Does Facebook Consider Hate Speech?](https://www.nytimes.com/interactive/2017/10/13/technology/facebook-hate-speech-quiz.html)
 * [Anti-Bully Twitter Bot Project](https://github.com/bananabot1024/Anti-Bully)
 * [Cyberbullying Detection System Project](https://github.com/aneesha/cbd)
 * [Hate Speech Detector Project](https://github.com/Data4Democracy/hate_speech_detector)
