@@ -58,6 +58,7 @@
   * [MySpace Group Data Labeled for Cyberbullying](http://www.chatcoder.com/Data/BayzickBullyingData.rar)
 * [CrowdFlower Data For Everyone Full Library](https://www.crowdflower.com/data-for-everyone-full-library/)
 * [UCI Machine Learning Repository](https://archive.ics.uci.edu/ml/index.php)
+* [Bullying Traces Data Set](http://research.cs.wisc.edu/bullying/data.html)
 
 # Hate Speech, Cyberbullying, and Abuse
 * [How AI became Instagram's weapon of choice in the war on cyberbullying](https://www.techrepublic.com/article/how-ai-became-instagrams-weapon-of-choice-in-the-war-on-cyberbullying/)
