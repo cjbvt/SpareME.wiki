@@ -67,6 +67,7 @@
 * [How Machine Learning Can Help Us Combat Online Abuse: A Primer](https://cyberbullying.org/machine-learning-can-help-us-combat-online-abuse-primer)
 * [Harmful Speech Online: At the Intersection of Algorithms and Human Behavior](https://cyberbullying.org/harmful-speech-online-intersection-algorithms-human-behavior)
 * [Parental Monitoring Apps and Cyberbullying – Our Review and Recommendations](https://cyberbullying.org/parental-monitoring-apps-cyberbullying-review-recommendations)
+* [Anti-Bully Twitter Bot](https://github.com/bananabot1024/Anti-Bully)
 
 # Miscellaneous Tools
 * [GitHub Markdown Table of Contents Generator](https://github.com/arthurhammer/github-toc)
