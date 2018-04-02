@@ -22,6 +22,9 @@ cd Spareme/api/
 # config file.
 vi env_file
 
+# Write super secret firebase key to config file.
+vi flask/firebase-private-key.json
+
 # Start web server container.
 docker-compose up -d nginx
 
