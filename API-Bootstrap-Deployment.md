@@ -26,7 +26,7 @@ vi env_file
 vi flask/firebase-private-key.json
 
 # Start web server container.
-docker-compose up -d nginx
+docker-compose up --build -d nginx
 
 # Use `docker ps` and wait until nginx container
 # is healthy before starting the letsencrypt
@@ -35,5 +35,5 @@ docker-compose up -d nginx
 # challenge-response process so it must be running
 
 # Start SSL cert container.
-docker-compose up -d letsencrypt
+docker-compose up --build -d letsencrypt
 ```
