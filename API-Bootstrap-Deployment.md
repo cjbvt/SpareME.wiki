@@ -25,6 +25,9 @@ vi env_file
 # Write super secret firebase key to config file.
 vi flask/firebase-private-key.json
 
+# Start database container.
+docker-compose up --build -d db
+
 # Start web server container.
 docker-compose up --build -d nginx
 
