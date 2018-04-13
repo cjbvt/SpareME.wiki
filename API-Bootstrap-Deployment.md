@@ -2,7 +2,7 @@
 # install packages
 sudo yum update -y
 sudo yum install -y git docker python3
-sudo pip3 install --upgrade pip3
+sudo pip3 install --upgrade pip
 pip install --user docker-compose
 
 # start docker service
