@@ -16,7 +16,7 @@ exec sudo su -l $USER
 
 # get api code
 git clone https://github.com/cjbvt/SpareME.git
-cd Spareme/api/
+cd SpareME/api/
 
 # Write super secret environment variables into
 # config file.
